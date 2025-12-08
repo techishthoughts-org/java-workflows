@@ -325,7 +325,7 @@ jobs:
       - name: 📦 Create GitHub Release
         id: create-release
         if: steps.check-tag.outputs.exists == 'false'
-        uses: softprops/action-gh-release@a74c6b72af54cfa997e81df42d94703d6313a2d0 # v2.0.6
+        uses: softprops/action-gh-release@a06a81a03ee405af7f2048a818ed3f03bbf83c7b # v2.5.0
         with:
           tag_name: ${{ steps.project-version.outputs.tag-name }}
           name: 🚀 Release ${{ steps.project-version.outputs.tag-name }}

@@ -197,7 +197,7 @@ jobs:
 
       - name: 📦 Setup Maven (if using Maven)
         if: needs.validate-inputs.outputs.build-tool-validated == 'maven'
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.m2
           key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
@@ -205,7 +205,7 @@ jobs:
 
       - name: 📦 Setup Gradle (if using Gradle)
         if: needs.validate-inputs.outputs.build-tool-validated == 'gradle'
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: |
             ~/.gradle/caches

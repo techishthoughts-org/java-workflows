@@ -178,7 +178,7 @@ jobs:
 
       - name: 📤 Upload SBOM
         if: inputs.generate-sbom == true && steps.sbom.outputs.path != ''
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: container-sbom-${{ inputs.image-tag }}
           path: container-sbom.json
@@ -186,7 +186,7 @@ jobs:
 
       - name: 📤 Upload Scan Results
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: scan-results-${{ inputs.image-tag }}
           path: |

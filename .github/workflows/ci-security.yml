@@ -267,7 +267,7 @@ jobs:
 
       - name: 📤 Upload Dependency-Check Report
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: dependency-check-report
           path: ./dependency-check-report/
